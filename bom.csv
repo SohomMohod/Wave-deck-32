@@ -1,1 +1,15 @@
+Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
+PCB,PCB,5,350.00,1750.00,,Lion Circuits,Grant,PCB for the controller
+Ps2 joystick breakout module,Part,4,50.00,200.00,https://robocraze.com/products/joystick-module,Robocraze,Grant,
+Esp32,Part,1,455.00,455.00,https://robocraze.com/products/esp32-development-board,Robocraze,Grant,
+Micro vibration motor,Part,3,54.00,162.00,https://robocraze.com/products/micro-vibration-motor-10-3mm-compact-dc-vibrating-motor,Robocraze,Grant,
+Enclosure 3d print,3D printed,1,750.00,750.00,,,Grant,
+Resistor,Part,1,,,,,Already own,
+Transistor,Part,2,21.00,42.00,https://robocraze.com/products/cdil-cl100-npn-silicon-planer-transistor-in-metal-can,Robocraze,Grant,
+Push Buttons,Part,10,,,,,Already own,
+Spdt switch,Part,2,16.00,32.00,https://robocraze.com/products/slide-switch-3-pin-2-way-spdt,Robocraze,Grant,
+Diode pack,Part,1,15.00,15.00,https://robocraze.com/products/1n4007-diode-pack-of-10,Robocraze,Grant,
+Tp4056 charger,Part,1,,,,,Already own,
+LiPo battery,Part,1,,,,,Already own,
+Total,,,,3406.00,,,,
 
