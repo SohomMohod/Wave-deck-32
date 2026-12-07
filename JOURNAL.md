@@ -3,7 +3,7 @@ title: "Wave Deck 32"
 github: "https://github.com/SohomMohod/Wave-deck-32"
 description: "Wave Deck 32 is a custom designed, rechargeable Bluetooth gaming controller with Dual Analog (or better, Hall effect) joysticks,\n8 tactile buttons, and dual vibrating motors in each hand grip driven by a simple 2n2222 transistor. It comes with a built in Li-Po battery and a tp4056 battery charger controlled by a SPDT switch so the battery charges only when not in play without risking damage while gaming"
 created_at: "2026-12-03"
-total_time: "7h 54m"
+total_time: "8h 36m"
 ---
 
 
@@ -104,3 +104,15 @@ At last, I added grooves to guide the wires of motor under the pcb
 Timelapse: https://lapse.hackclub.com/timelapse/3UTMea0wxx5F
 
 **Total time spent: 30m**
+
+# December 7, 2026 (entry 2): Added slot for PCB and screw holes
+<!-- fabricate:entry 5026 -->
+
+I improved my existing cad design by adding screw holes to screw the 2 shells together and then added slots so the pcb sits perfectly
+
+![](https://fabricate.hackclub-assets.com/e08f3ce4bc5470fad29ef5f30d604e15638793d15ae76980087ea2d2498b0157/image-png/finalcad.PNG)
+![](https://fabricate.hackclub-assets.com/585e71d4d2a32b383409eeaf5257103580131a20bee9e2a142d7f049cd927535/image-png/topshell%20final.PNG)
+
+Timelapse: https://lapse.hackclub.com/timelapse/4VXnGybz76Q0
+
+**Total time spent: 42m**
