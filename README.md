@@ -32,3 +32,7 @@ https://cad.onshape.com/documents/24074af2c16c8b0a7f28b3c1/w/f01e92437b7c5f90b76
 
 ## Schematic
 ![](https://fabricate.hackclub-assets.com/f2b96049cb038b4268a3a4e84194da41476bfacc039f6312578016260a99f010/image-png/Schematic.PNG)
+
+## Assembled 3D render
+![](https://fabricate.hackclub-assets.com/b84cb49f169d12ccd31d27422d411df529b4e67f64585c0a3809eac72bc78473/image-png/fullocbbottom.PNG)
+![](https://fabricate.hackclub-assets.com/1111091848cd3c01826850c026cf65ab583384360ddd0f739a4962101590086f/image-png/Fully%20Made%20pcb.PNG)
