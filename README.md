@@ -20,7 +20,8 @@ Wave Deck 32 is a custom designed, rechargeable Bluetooth gaming controller with
 ### 3.Putting everything together
 - The top and bottom shells are connected by standard m.2/m.3 screws.
 - The grips are connected by superglue because screws will ruin their ergonomics.
-
+- The pcb is placed inside the shell using slots built in the bottom shell to hold it in place.
+- There is good amount of clearance between battery and the shell and the motors sit inside the grips using glue.
 
 ## Onshape link - 
 https://cad.onshape.com/documents/24074af2c16c8b0a7f28b3c1/w/f01e92437b7c5f90b7609f8d/e/91ea84184530c3b8b6ccb42e?renderMode=0&uiState=6b15073144d1816e24cfca3b
