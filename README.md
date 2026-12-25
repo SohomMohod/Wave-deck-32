@@ -17,7 +17,7 @@ Wave Deck 32 is a custom designed, rechargeable Bluetooth gaming controller with
 - The Controller has a dead zone in middle to prevent stick drift and movement without human interaction.
 - The device consists of 10 push button (normally open) for button inputs.
 
-### Putting everything together
+### 3.Putting everything together
 - The top and bottom shells are connected by standard m.2/m.3 screws.
 - The grips are connected by superglue because screws will ruin their ergonomics.
 
